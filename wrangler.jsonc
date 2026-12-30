@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "queen-l",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "c379e41b-8da2-47ec-9b79-cc7a1b57d5a9",
       "migrations_dir": "cloudflare/migrations"
     }
   ],
