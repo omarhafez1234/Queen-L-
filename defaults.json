@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "brand": "Queen L",
+  "logo": "logo.svg",
+  "theme": [
+    "#FFFFFF",
+    "#FCE7F2",
+    "#FFFFFF",
+    "#D90072",
+    "#D90072",
+    "#680737",
+    "#FCE7F2"
+  ],
+  "labels": [
+    [
+      "New In",
+      "وصل حديثاً"
+    ],
+    [
+      "Shop",
+      "تسوّقي"
+    ],
+    [
+      "Lookbook",
+      "الإطلالات"
+    ],
+    [
+      "Shop the collection",
+      "تسوّقي المجموعة"
+    ],
+    [
+      "New In",
+      "وصل حديثاً"
+    ],
+    [
+      "Filter & Sort",
+      "تصفية وترتيب"
+    ],
+    [
+      "Queen L styling notes",
+      "من دفتر كوين إل"
+    ],
+    [
+      "Ivory meets sky blue",
+      "درجات هادية، طبقات خفيفة"
+    ],
+    [
+      "At Queen L, we start with pieces you can wear more than one way. Pair the blue striped shirt with cream trousers. On cooler days, layer the ivory knit over it and let a hint of stripe show at the cuffs.",
+      "اختياراتنا في كوين إل بتبدأ بقطعة تقدري تلبسيها بأكتر من طريقة. جرّبي القميص السماوي مع بنطلون كريمي، وفي الأيام الأبرد البسي فوقه البلوفر العاجي وسيبي أطراف القميص المقلّم تظهر من تحت الكمّ."
+    ],
+    [
+      "Shop both pieces ↗",
+      "شوفي القطعتين ↗"
+    ],
+    [
+      "Shopping guide",
+      "أسئلة متكررة"
+    ],
+    [
+      "Styling notes",
+      "تنسيقات كوين إل"
+    ],
+    [
+      "FAQs",
+      "الأسئلة المتكررة"
+    ],
+    [
+      "Ordering information",
+      "معلومات الطلب"
+    ],
+    [
+      "Back to top ↑",
+      "للأعلى ↑"
+    ]
+  ],
+  "faq": [
+    [
+      "How do I take my measurements?",
+      "إزاي آخد مقاساتي؟",
+      "Measure around the fullest part of your chest and the narrowest part of your waist. Keep the tape level and relaxed. The sizes shown are examples. Measurements for each piece are still pending.",
+      "قيسي محيط الصدر عند أعرض نقطة ومحيط الوسط عند أضيق نقطة. خلي شريط القياس أفقي من غير شد. المقاسات المعروضة للتجربة، ولسه بنراجع قياسات كل قطعة."
+    ],
+    [
+      "Where are my favourites saved?",
+      "هلاقي القطع المفضلة فين؟",
+      "Tap the heart on a piece, then the heart in the header. Your selection stays in this browser on this device.",
+      "اضغطي على القلب فوق صورة القطعة، وبعدها افتحي القلب أعلى الصفحة. اختياراتك بتتحفظ في نفس المتصفح على الجهاز ده."
+    ],
+    [
+      "How do I change a size in my bag?",
+      "إزاي أغيّر المقاس في الحقيبة؟",
+      "Use the minus button until the old size disappears. Reopen the piece and add the new size.",
+      "اضغطي على علامة الناقص لحد ما المقاس القديم يختفي من الحقيبة. افتحي القطعة تاني وضيفي المقاس الجديد."
+    ],
+    [
+      "Can I place a real order?",
+      "أقدر أطلب دلوقتي؟",
+      "",
+      ""
+    ]
+  ],
+  "slides": [
+    [
+      "The Winter Edit",
+      "مختارات الشتاء",
+      "hero.webp",
+      -1
+    ],
+    [
+      "Soft Layers",
+      "طبقات ناعمة",
+      "1.webp",
+      1
+    ],
+    [
+      "After Dark",
+      "بعد الغروب",
+      "2.webp",
+      2
+    ]
+  ],
+  "season": [
+    "Fall / Winter 2026",
+    "خريف / شتاء ٢٠٢٦"
+  ],
+  "pair": [
+    3,
+    1
+  ],
+  "contact": "",
+  "policy": [
+    "",
+    ""
+  ],
+  "shipping": 0,
+  "accept": true,
+  "story": true,
+  "language": "en",
+  "products": [
+    {
+      "item": [
+        "Espresso Wrap Coat",
+        "معطف بني بحزام",
+        3290,
+        "Coats",
+        "معاطف"
+      ],
+      "piece": [
+        "Espresso brown",
+        "بني إسبريسو",
+        "Wide lapels frame the wrap front. Tie the belt over a slim black top to define the waist.",
+        "ياقة عريضة وقصّة لف. جرّبيه فوق توب أسود بسيط واربطي الحزام لتحديد الوسط."
+      ],
+      "sku": "QL-001",
+      "image": "0.webp",
+      "active": true,
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "size": "XL",
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "item": [
+        "Ivory Ribbed Knit",
+        "بلوفر عاجي مضلّع",
+        1450,
+        "Knitwear",
+        "تريكو"
+      ],
+      "piece": [
+        "Ivory",
+        "عاجي",
+        "A high neck and chunky vertical ribs. Balance the relaxed sleeves with straight trousers.",
+        "رقبة عالية وتضليع طولي بارز. نسّقي الأكمام الواسعة مع بنطلون بقصّة مستقيمة."
+      ],
+      "sku": "QL-002",
+      "image": "1.webp",
+      "active": true,
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "size": "XL",
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "item": [
+        "Noir Bomber Jacket",
+        "جاكيت بومبر أسود",
+        2790,
+        "Jackets",
+        "جاكيتات"
+      ],
+      "piece": [
+        "Black",
+        "أسود",
+        "A roomy bomber with a zip front and gathered hem. Wear it open over a white tee.",
+        "جاكيت واسع بسوستة وحافة مضمومة. جرّبيه مفتوح فوق تيشيرت أبيض."
+      ],
+      "sku": "QL-003",
+      "image": "2.webp",
+      "active": true,
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "size": "XL",
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "item": [
+        "Sky Stripe Shirt",
+        "قميص سماوي مخطط",
+        1190,
+        "Shirts",
+        "قمصان"
+      ],
+      "piece": [
+        "Sky blue",
+        "سماوي",
+        "Fine vertical stripes and dropped shoulders. Roll the cuffs and tuck one side into high-rise trousers.",
+        "خطوط رفيعة وكتف ساقط. اطوي الكمّ ودخّلي طرف واحد من القميص في بنطلون وسطه عالي."
+      ],
+      "sku": "QL-004",
+      "image": "3.webp",
+      "active": true,
+      "sizes": [
+        {
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "size": "XL",
+          "stock": 10
+        }
+      ]
+    }
+  ]
+}

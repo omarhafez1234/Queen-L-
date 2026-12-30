@@ -1,0 +1,14 @@
+{
+  "name": "queen-l",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node cloudflare/build-assets.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "dev": "npm run build && wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "4.163.0"
+  }
+}

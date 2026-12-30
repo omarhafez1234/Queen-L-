@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Queen L — Womenswear</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="racks.css"><script defer src="merch.js"></script><script defer src="racks.js"></script><script defer src="store.js"></script><link rel="icon" href="logo.svg"></head>
+<body>
+<header class="mast">
+ <div class="mast-top">
+  <div class="region"><button id="menu" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M1 7h22M1 16h22"/></svg></button><button id="country"><i class="egypt"></i><span>Egypt</span><svg viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg></button><button id="language">عربي</button></div>
+  <a href="#" class="logo"><img src="logo.svg" alt="Queen L"></a>
+  <nav class="boutiqueNav">
+    <a href="#" id="homeNav">Home</a>
+    <button id="newAll" data-ar="وصل حديثاً">New In</button>
+    <button id="shop" data-ar="تسوّقي">Shop</button>
+    <details class="collectionMenu"><summary>Collections</summary>
+     <div><a href="#racks" id="priceLink">Best Price</a><span id="deptItems"></span>
+      <a href="#collectionStrip" id="allLink">All products</a><button id="looks" data-ar="الإطلالات">Lookbook</button>
+      <a href="#reviews" id="reviewsLink">Reviews</a>
+     </div>
+    </details>
+    <a href="#story" id="storyNav">Styling</a><a href="#newsletter" id="contactNav">Contact</a>
+  </nav>
+  <form role="search" id="topSearch"><button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg></button><input type="search" autocomplete="off"></form>
+  <div class="utilities"><button id="search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><span>Search</span></button><a href="#newsletter" id="newsLink"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Newsletter</span></a><button id="myShop"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.6"/><path d="M2 21v-2q10-12 20 0v2Z"/></svg></button><button id="saved" aria-label="Wishlist"></button><button id="bag" aria-label="Bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 15H3L4 7ZM8 9V6a4 4 0 0 1 8 0v3"/></svg><span id="count"></span></button></div>
+ </div>
+ 
+</header><div id="customNav" hidden></div>
+<main><section class="hero">
+<div><small id="edition"></small><h1></h1><a href="#new" class="cta"><span data-ar="تسوّقي المجموعة">Shop the collection</span> <span>↗</span></a></div>
+<div class="controls"><button id="prev" aria-label="Previous">←</button><button id="cycle" aria-label="Pause slideshow">?</button><button id="next" aria-label="Next">→</button></div>
+<div class="campaign-picks"></div>
+<div class="meter" dir="ltr"><span id="num"></span><i></i>03</div>
+</section>
+<section id="new"><div class="row"><h2 data-ar="وصل حديثاً">New In</h2><button id="filter"><span data-ar="تصفية وترتيب">Filter & Sort</span> <svg viewBox="0 0 24 24"><path d="M1 7h6m4 0h12M1 17h13m4 0h5"/><circle cx="9" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></svg></button></div>
+<div id="categories"></div><div id="grid"></div></section>
+<section id="racks" hidden aria-labelledby="rackTitle">
+  <h2 id="rackTitle"></h2>
+  <div class="rack-stage" dir="ltr">
+    <div class="rails"></div>
+    <div class="rack-slot"><div class="rack-card"></div></div>
+  </div>
+</section>
+<section id="story">
+  <div class="pair"><button><img src="3.webp" loading="lazy" alt=""><span>+</span></button><button><img src="1.webp" loading="lazy" alt=""><span>+</span></button></div>
+  <div class="copy">
+    <small data-ar="من دفتر كوين إل">Queen L styling notes</small>
+    <h2 data-ar="درجات هادية، طبقات خفيفة">Ivory meets sky blue</h2>
+    <p data-ar="اختياراتنا في كوين إل بتبدأ بقطعة تقدري تلبسيها بأكتر من طريقة. جرّبي القميص السماوي مع بنطلون كريمي، وفي الأيام الأبرد البسي فوقه البلوفر العاجي وسيبي أطراف القميص المقلّم تظهر من تحت الكمّ.">At Queen L, we start with pieces you can wear more than one way. Pair the blue striped shirt with cream trousers. On cooler days, layer the ivory knit over it and let a hint of stripe show at the cuffs.</p>
+    <button id="pair" data-ar="شوفي القطعتين ↗">Shop both pieces ↗</button>
+  </div>
+</section>
+<section id="collectionStrip" aria-labelledby="collectionTitle" hidden>
+ <div class="stripHeading">
+  <h2 id="collectionTitle"></h2>
+  <div class="review-controls" dir="ltr"><button id="collectionLeft">←</button><button id="collectionPlay">Ⅱ</button><button id="collectionRight">→</button></div>
+ </div>
+ <div id="collectionWindow" dir="ltr"><div id="collectionTrack"></div></div>
+</section>
+<div id="extraContent"></div><section id="help"><h2 data-ar="أسئلة متكررة">Shopping guide</h2><div id="answers"></div></section>
+<section id="reviews" aria-labelledby="reviewTitle" hidden>
+ <div class="row"><div><h2 id="reviewTitle"></h2><p id="reviewNote"></p></div>
+ <div class="review-controls" dir="ltr"><button id="reviewLeft">←</button><button id="reviewPlay">Ⅱ</button><button id="reviewRight">→</button></div></div>
+ <div id="reviewWindow" dir="ltr"><div id="reviewTrack"></div></div>
+</section>
+</main>
+<section id="newsletter">
+ <div class="newsCopy">
+  <h2></h2><p></p><details><summary></summary><p></p></details>
+  <form id="joinList"><input type="email" dir="ltr" autocomplete="email" name="email" required maxlength="254" placeholder="your@address.com"><button type="submit">Sign Up</button></form>
+  <div id="newsStatus" role="status"></div>
+  <div id="networks" hidden></div>
+ </div>
+ <div class="care">
+  <h3></h3><p><span id="careText"></span> <a href="#help" id="careLink"></a></p>
+  <div id="contactText" dir="auto"></div>
+  <h3></h3><button id="market"><i class="egypt"></i><span>Egypt</span></button>
+ </div>
+</section>
+<footer><a href="#" class="logo"><img src="logo.svg" alt="Queen L"></a>
+<a href="#story" data-ar="تنسيقات كوين إل">Styling notes</a>
+<a href="#help" data-ar="الأسئلة المتكررة">FAQs</a>
+<button id="info" data-ar="معلومات الطلب">Ordering information</button><a href="#" data-ar="للأعلى ↑">Back to top ↑</a><a href="/admin" id="adminLink">Admin</a><div id="footerLinks" hidden></div></footer>
+<dialog><div class="row"><h3></h3><button id="close" aria-label="Close">×</button></div><article></article></dialog>
+</body></html>
+
+
+

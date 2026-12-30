@@ -1,0 +1,7 @@
+orders.local.jsonl
+private/
+.env
+.dev.vars
+.wrangler/
+node_modules/
+site/
